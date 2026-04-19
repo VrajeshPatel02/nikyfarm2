@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f6;
+  --foreground: #1a1c1a;
+  --primary: #38542e;
+  --primary-container: #4f6d44;
+  --on-primary: #ffffff;
+  --secondary: #725a43;
+  --secondary-container: #feddc0;
+  --surface-container-low: #f4f3f1;
+  --surface-container-lowest: #ffffff;
+  --outline: rgba(115, 121, 110, 0.2);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary: var(--on-primary);
+  --color-secondary: var(--secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-surface-low: var(--surface-container-low);
+  --color-surface-lowest: var(--surface-container-lowest);
+  --color-outline: var(--outline);
+  
+  --font-serif: var(--font-noto-serif);
+  --font-sans: var(--font-manrope);
+
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-noto-serif), serif;
+}
+
+.glass {
+  background: rgba(250, 249, 246, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.tonal-card {
+  background: var(--surface-container-lowest);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tonal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(26, 28, 26, 0.06);
+}
